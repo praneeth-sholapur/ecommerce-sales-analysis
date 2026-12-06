@@ -125,5 +125,5 @@ Run all cells top to bottom. Charts save automatically as PNG files.
 
 ---
 
-*Praneeth Sholapur · Data & Business Analyst · California, USA*  
-*[Portfolio](https://praneeth7-bot.github.io) · [LinkedIn](https://linkedin.com/in/praneeth-sholapur-1b89062a3) · [Tableau Public](https://public.tableau.com/app/profile/praneeth.sholapur)*
+*Praneeth Sholapur · Data Engineer · California, USA*  
+*[Portfolio](https://praneeth-sholapur.github.io) · [LinkedIn](https://linkedin.com/in/praneeth-sholapur) · [Tableau Public](https://public.tableau.com/app/profile/praneeth.sholapur)*
